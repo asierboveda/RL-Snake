@@ -131,3 +131,7 @@ En esta maquina se ha usado tambien el Python bundled de Codex cuando Anaconda f
 - Las metricas disponibles son parciales y deben leerse por version.
 - v4 tiene artefacto de modelo, pero falta evaluacion formal versionada.
 - El pipeline de vision esta separado del entrenamiento PPO; la integracion end-to-end completa queda como siguiente paso.
+
+## Licencia
+
+MIT — ver [LICENSE](LICENSE).
